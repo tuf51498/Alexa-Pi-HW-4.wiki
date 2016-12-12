@@ -24,6 +24,7 @@
 
 # 3. Setup Procedure
 
+* Link your Raspberry Pi to your computer by using a Serial to USB cable
 * Right click on the start menu and then Device Manager to find your COM port
 * Open the putty and type your COM port and the speed, the speed is 115200
 * Open a terminal window and login by using the username: pi, and the password: raspberry.
