@@ -1,7 +1,7 @@
 # 1. Project objective:
 
 
-* The objective of this project access Pi through a computer using putty(SSH) and logging into the root and installing MQTT on the Raspberry Pi.
+* The objective of this project is to access Raspberry Pi through a computer using putty(SSH) and logging into the root and installing MQTT on the Raspberry Pi.
 
 
 ***
