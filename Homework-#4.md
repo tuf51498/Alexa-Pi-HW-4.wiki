@@ -1,4 +1,4 @@
-**1. Project objective:**
+# 1. Project objective:
 
 
 * The objective of this project access Pi through a computer using putty(SSH) and logging into the root and installing MQTT on the Raspberry Pi.
@@ -8,7 +8,7 @@
 
 
 
-**2. Components:**
+# 2. Components:
 
 
 * The assembled Raspberry Pi 
@@ -22,7 +22,7 @@
 ***
 
 
-**3. Setup Procedure**
+# 3. Setup Procedure
 
 * Right click on the start menu and then Device Manager to find your COM port
 * Open the putty and type your COM port and the speed, the speed is 115200
@@ -61,3 +61,5 @@
 
 
 ***
+
+# 4. Summary:
